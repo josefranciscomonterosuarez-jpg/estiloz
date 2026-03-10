@@ -1,0 +1,41 @@
+/* 
+ * HERO CAROUSEL BACKGROUND
+ * 
+ * Puedes cambiar fácilmente la imagen de fondo modificando la URL en --hero-bg-image
+ * Esta variable CSS te permite controlar la imagen desde un solo lugar.
+ * 
+ * CÓMO MODIFICAR:
+ * 1. Reemplaza la URL entre comillas con tu propia imagen
+ * 2. Puedes usar URLs de internet: url('https://example.com/tu-imagen.jpg')
+ * 3. O imágenes locales: url('/ruta/a/tu/imagen.jpg')
+ * 
+ * EJEMPLO:
+ * --hero-bg-image: url('https://images.unsplash.com/photo-tu-imagen');
+ */
+
+:root {
+  /* PLACEHOLDER - Cambia esta URL por tu imagen personalizada */
+  --hero-bg-image: url('https://images.unsplash.com/photo-1522202176988-66273c2fd55f?w=1600&q=80');
+  
+  /* Puedes también ajustar otros aspectos del hero aquí */
+  --hero-overlay-opacity: 0.3;
+  --hero-height: 600px;
+}
+
+.hero-background {
+  background-image: var(--hero-bg-image);
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.hero-carousel {
+  height: var(--hero-height);
+}
+
+/* Responsive height para móviles */
+@media (max-width: 768px) {
+  .hero-carousel {
+    height: 500px;
+  }
+}
